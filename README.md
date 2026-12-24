@@ -1,8 +1,8 @@
 # Sparkle2Blue Pool Service
 
-Static commercial website for Lake Charles, Louisiana.
+Static commercial website for Lake Charles, Louisiana. All website files and five WebP assets are in the repository root.
 
-## Cloudflare Pages deployment
-Connect this repository to Cloudflare Pages, select `main` as the production branch, choose no framework, leave the build command empty, and set the output directory to `.`. Upload the six website files from the website package to the repository root before deploying. Future pushes to `main` trigger production deployments.
+## Cloudflare Pages
+Connect this repository to Cloudflare Pages. Production branch: `main`. Framework: None. Build command: blank. Build output directory: `.`. No environment variables required. Future pushes to main trigger production deployments after Git integration is enabled.
 
-No build dependencies or hosting watermark are required by the website itself.
+Contact: (337) 317-2848. Quote requests use email or telephone.
